@@ -1,11 +1,12 @@
 # BSF-Reference-Panel
+
  A Haplotype Reference Panel and Genotype Imputation Framework for the Black Soldier Fly (Hermetia illucens)
+ A haplotype reference panel for BSF, derived from 168 individuals sequenced at an average depth of 14.4×, including both wild and captive populations. The panel captures nearly 29.9 million high-quality SNPs, including rare alleles and population-specific variants, providing a foundation for reference-based imputation in this species. To demonstrate its utility, we benchmarked three imputation tools: QUILT v1.0.5, GLIMPSE2, and STITCH v1.7.2, across a range of sequencing depths and allele frequency bins. The results highlight trade-offs between accuracy and computational efficiency, offer practical guidelines for selecting imputation workflows, and demonstrate that lcWGS can deliver accurate and scalable genotyping in BSF. 
 
 ## 📄 Publications
+Muchina P. et al. (2026). A haplotype reference panel and genotype imputation framework for the black soldier fly (Hermetia illucens). Genomics, 118, 111206. https://doi.org/10.1016/j.ygeno.2026.111206
 
 Muchina P. et al. (2026). Human-mediated dispersal and breeding reshape global genomic patterns in black soldier flies. Genomics, 118, 111208. https://doi.org/10.1016/j.ygeno.2026.111208
-
-Muchina P. et al. (2026). A haplotype reference panel and genotype imputation framework for the black soldier fly (Hermetia illucens). Genomics, 118, 111206. https://doi.org/10.1016/j.ygeno.2026.111206
 
 ## 📁 Repository Structure
 
